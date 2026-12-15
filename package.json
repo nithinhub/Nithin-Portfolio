@@ -1,0 +1,1 @@
+{"name":"nithin-sethu-portfolio","version":"1.0.0","private":true,"scripts":{"start":"node server.js","build":"python build.py","check":"node --check app.js && node --check server.js"}}
